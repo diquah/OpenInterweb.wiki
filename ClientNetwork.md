@@ -1,1 +1,0 @@
-To be able to interact with the InterWeb System with all its functionality, you need to create/register your computer on the network. To do this, run `network.lua` If you do not specify any parameters the program will randomly generate an IPv4. The first parameter will set the computer's IP to a custom string, if available.
