@@ -2,4 +2,4 @@ The `ipconfig.lua` file on the Client Computer is responsible for creating and m
 
 To be able to interact with the InterWeb System with all its functionality, you need to create/register your computer on the Interweb (see Wiki home page). To generate an IPv4 address and announce your computer on the Interweb, run: `ipconfig.lua -s`, or choose your own custom IPv4 address by adding your preferred address like so: `ipconfig.lua -s 12.345.678.90` Your address _must_ be in IPv4 format.
 
-Running `ipconfig.lua -m` will return your IPv4 and MAC addresses. To ping an address (for checking if an IP is in use or if it exists; when you register an IP this is done automatically) simply run `ipconfig.lua -p` and then the address.
+To see your computer's network information, simply type `ipconfig` without any parameters. If you have not registered an IP on the network, the IPv4 slot will be empty.
