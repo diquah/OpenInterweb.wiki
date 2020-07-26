@@ -6,3 +6,5 @@ Setting up a virtual internet in your minecraft world is rather simple. The only
 _Note: Because there is no bit limit on data, valid IPv4_
 
 Keep in mind that, as of 7/25/2020, when pinging (this occurs during the creation and assigning of an IPv4) the computer will only wait for **4 Relays** (with no upgrades) before confirming that no one has the same IP as that of which it is trying to assign. If you setup your network correctly following the diagram below, this should be more than enough time.
+
+![](https://imgur.com/kPRrYQs)
