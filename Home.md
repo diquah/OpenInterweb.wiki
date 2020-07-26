@@ -7,4 +7,8 @@ _Note: Because there is no bit limit on data, valid IPv4 can contain numbers tha
 
 Keep in mind that, as of 7/25/2020, when pinging (this occurs during the creation and assigning of an IPv4) the computer will only wait for **4 Relays** (with no upgrades) before confirming that no one has the same IP as that of which it is trying to assign. If you setup your network correctly following the diagram below, this should be more than enough time.
 
-![](https://imgur.com/kPRrYQs)
+![good diagram](https://imgur.com/PEOqxna)
+
+Here is a _**bad**_ example of how to connect multiple "networks". You should _not_ disrupt the main internet cable with Relays because of further delays down the line.
+
+![bad diagram](https://imgur.com/nyeaKmL)
